@@ -1,0 +1,3 @@
+precip/*.tif
+results
+__pycache__
