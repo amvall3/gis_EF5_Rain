@@ -1,3 +1,4 @@
 precip/*.tif
 results
 __pycache__
+logs
